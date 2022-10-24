@@ -1,0 +1,2 @@
+Welcome to the Minimilitia-mod-apk wiki
+[Mini militia Mod Apk](https://minimilitiamodapk.net) is created by the developers as per their requirements. You can use any of the mod to play the game and win the chances. 
